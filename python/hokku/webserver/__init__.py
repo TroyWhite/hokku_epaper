@@ -23,7 +23,7 @@ logger = logging.getLogger(__name__)
 
 def main() -> None:
     logging.basicConfig(
-        level=logging.INFO,
+        level=logging.DEBUG,
         format="%(levelname)s %(name)s: %(message)s",
         stream=sys.stderr,
     )
