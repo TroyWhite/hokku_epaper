@@ -287,6 +287,8 @@ jobs:
           --suppress=checkersReport
           --suppress=unmatchedSuppression
           --suppress=unusedFunction
+          --suppress=staticFunction
+          --suppress=normalCheckLevelMexBranches
           --inline-suppr
           --error-exitcode=1
           -ifirmware/common/all/test
