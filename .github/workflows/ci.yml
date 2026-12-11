@@ -258,7 +258,7 @@ jobs:
           --suppress=unmatchedSuppression
           --suppress=unusedFunction
           --suppress=staticFunction
-          --suppress=normalCheckLevelMexBranches
+          --suppress=normalCheckLevelMaxBranches
           --inline-suppr
           --error-exitcode=1
           -ifirmware/bigme_f7/test
@@ -290,7 +290,7 @@ jobs:
           --suppress=unmatchedSuppression
           --suppress=unusedFunction
           --suppress=staticFunction
-          --suppress=normalCheckLevelMexBranches
+          --suppress=normalCheckLevelMaxBranches
           --inline-suppr
           --error-exitcode=1
           -ifirmware/common/all/test
